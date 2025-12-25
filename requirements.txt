@@ -1,0 +1,10 @@
+streamlit
+torch==2.4.0+cpu
+torchvision==0.19.0+cpu
+torchaudio==2.4.0+cpu
+--index-url https://download.pytorch.org/whl/cpu
+segmentation-models-pytorch
+albumentations
+opencv-python-headless
+matplotlib
+numpy
